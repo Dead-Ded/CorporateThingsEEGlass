@@ -1,0 +1,12 @@
+<resources>
+    <jdbc-connection-pool name="polyclinicPool"
+                          res-type="javax.sql.DataSource"
+                          datasource-classname="org.postgresql.ds.PGSimpleDataSource">
+        <property name="serverName" value="localhost"/>
+        <property name="portNumber" value="5432"/>
+        <property name="databaseName" value="polyclinic"/>
+        <property name="User" value="postgres"/>
+        <property name="Password" value="<CHANGE_ME>"/>
+    </jdbc-connection-pool>
+    <jdbc-resource jndi-name="jdbc/polyclinic" pool-name="polyclinicPool"/>
+</resources>
